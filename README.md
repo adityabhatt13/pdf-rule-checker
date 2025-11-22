@@ -169,5 +169,25 @@ Simple health check. Returns `{ "status": "ok" }`.
 - Frontend API URL should come from environment at build time.
 - Add scripts to backend `package.json` (e.g., `start`), process manager (PM2), and health checks for your platform.
 
-## License
-ISC (default in `backend/package.json`). Update if needed.
+  ## Images
+  **Desktop View (Light Mode)**:
+  <img width="947" height="449" alt="image" src="https://github.com/user-attachments/assets/f2cec3e7-8d3a-48d7-ae0c-51cacac4417b" />
+  <img width="1894" height="894" alt="image" src="https://github.com/user-attachments/assets/55966db7-a5b8-4f02-984c-3519becb9930" />
+
+  **Desktop View (Dark Mode)**:
+  <img width="1891" height="897" alt="image" src="https://github.com/user-attachments/assets/4eb558ea-9d09-4f61-9129-1d7bfd5b0963" />
+  <img width="1888" height="890" alt="image" src="https://github.com/user-attachments/assets/345c45f0-cace-4a4e-ab75-6e8bfe1fa48e" />
+
+  **Mobile View (Light Mode)**:
+
+
+  <img width="440" height="790" alt="image" src="https://github.com/user-attachments/assets/bac85feb-cfc0-4bda-a4ce-ce5895b6113c" />
+  <img width="436" height="786" alt="image" src="https://github.com/user-attachments/assets/e9f61f2c-2a97-44f9-8e5c-dda3396bb740" />
+
+  **Mobile View (Dark Mode)**:
+
+
+  <img width="440" height="785" alt="image" src="https://github.com/user-attachments/assets/91cf081f-96bd-4155-b73a-903f62e492da" />
+  <img width="437" height="779" alt="image" src="https://github.com/user-attachments/assets/3c22aa59-c520-43c2-8bbd-5dacee9917a0" />
+
+
